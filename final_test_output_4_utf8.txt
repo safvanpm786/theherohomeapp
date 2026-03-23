@@ -1,0 +1,9 @@
+﻿00:00 +0: loading C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/explore_flow_test.dart
+00:00 +0: C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/explore_flow_test.dart: (setUpAll)
+00:00 +0: C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/explore_flow_test.dart: Explore Screen Flow Test
+00:02 +1: C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/provider_profile_test.dart: Provider Profile Screen Test
+00:02 +2: C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/registration_flow_test.dart: Registration Flow Test
+00:03 +3: C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/smoke_test.dart: Smoke Test - Complete Registration Flow
+00:03 +4: C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/registration_flow_test.dart: SignUp to Login Navigation
+00:03 +5: C:/Users/MY PC/Downloads/stitch_provider_profile/home_hero/test/registration_flow_test.dart: (tearDownAll)
+00:03 +5: All tests passed!
